@@ -44,6 +44,8 @@
 
 > 基于 **Java 17 + Spring Boot 3.3 + DDD 分层** 的插件化 Agent 框架，统一组织模型调用、ReAct 执行、工具调度、权限审批、插件扩展与全链路轨迹观测。
 
+![Agent 执行轨迹时间线](https://raw.githubusercontent.com/Gaoxiansheng/agent-harness-java/main/docs/images/02-trace-timeline.png)
+
 **我解决了什么**：每个项目都要重写一遍「模型调用 → 工具调用 → 结果回填 → 会话管理 → 流式输出」的胶水代码——这套框架把 Agent 运行时的骨架、边界与可观测性提前搭好。
 
 **技术亮点**
@@ -84,6 +86,8 @@
 ### 4️⃣ ZenTao Bug Workflow — 给 AI 一个 Bug 号，它自己修完并提 MR
 
 > 给 AI 一个禅道 Bug 号，它自己拉单、看图和备注、对照需求、分析根因、建分支、写代码、提 MR、回写禅道并清理现场——**完整闭环**，而非「读一下描述给个改法」。
+
+![ZenTao Bug Workflow 完整闭环](https://raw.githubusercontent.com/Gaoxiansheng/zentao-bug-workflow/main/docs/images/workflow-hero.svg)
 
 **我解决了什么**：把散落在 bug 描述、备注、截图、需求文档里的证据串起来，在隔离环境里安全修复，并让人始终在回路里。
 
