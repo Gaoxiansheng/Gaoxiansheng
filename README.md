@@ -2,10 +2,10 @@
 
 # Gaoooo 👋
 
-### Java 后端工程师 · AI 工程化实践者
+### 企业级 AI 工程化实践者
 
 **不堆 Demo，做能跑在生产环境的 AI 基础设施。**  
-从「统一模型接入」到「Agent 运行时」再到「AI 研发工具」，我在每一层都交付了可自托管、可观测、可测试的完整系统。
+从「统一模型接入」到「Agent 工程化」再到「AI 研发工具」，我在每一层都交付了可自托管、可观测、可测试的完整系统。
 
 ![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3-6DB33F?logo=springboot&logoColor=white)
@@ -16,50 +16,6 @@
 
 </div>
 
----
-
-## 🧭 我是谁
-
-我是一名专注 **AI 工程化** 的 Java 后端工程师。过去一段时间里，我围绕「大模型如何真正落地到工程与研发流程」这条主线，从零构建了 **5 个原创项目**，覆盖从底层模型网关、Agent 执行框架，到研发效能工具与工程脚手架的完整链路。
-
-我不满足于「调通 API」的 Demo——每个项目都带着生产级思维：**清晰的架构边界、插件化扩展、权限与审计、流式与可观测性、严格的测试与质量门禁**。下面是我的能力全景。
-
----
-
-## 🏗️ 能力全景：一条贯穿「模型 → 智能体 → 研发」的技术主线
-
-```mermaid
-flowchart TB
-    subgraph L1["① 接入层 · 让所有模型统一可用"]
-        UG["UniGate<br/>大模型 API 网关<br/>多协议接入 · 协议转换 · 智能调度 · 安全审计"]
-    end
-    subgraph L2["② 运行时层 · 让模型能干活"]
-        AH["Agent Harness Java<br/>插件化 Agent 框架<br/>ReAct · 工具审批 · MCP · 轨迹观测"]
-    end
-    subgraph L3["③ 研发效能层 · 让 AI 赋能工程师"]
-        CM["Code Map<br/>可交互离线代码地图"]
-        ZW["ZenTao Bug Workflow<br/>AI 自动修 Bug 闭环"]
-    end
-    subgraph L0["④ 工程底座 · 沉淀可复用能力"]
-        SC["springboot-commons<br/>开箱即用 Spring Boot 脚手架"]
-    end
-
-    UG -->|"统一模型入口"| AH
-    AH -->|"Agent 能力输出"| CM
-    AH -->|"自动化执行"| ZW
-    SC -.->|"工程范式底座"| UG
-    SC -.-> AH
-
-    style UG fill:#6DB33F,color:#fff
-    style AH fill:#4F8DF7,color:#fff
-    style CM fill:#8b5cf6,color:#fff
-    style ZW fill:#8b5cf6,color:#fff
-    style SC fill:#f59e0b,color:#fff
-```
-
-> 这四个层次不是孤立的项目，而是同一套技术判断的逐层展开：**把复杂能力封装成稳定、安全、可扩展的工程系统**。
-
----
 
 ## 🌟 代表项目
 
@@ -158,8 +114,6 @@ flowchart TB
 
 ## 💡 我的工程方法论
 
-这些原则贯穿上面每一个项目，是我希望面试官看到的东西：
-
 | 原则 | 具体体现 |
 |:---|:---|
 | **架构先于编码** | DDD 七模块、端口与适配器、统一中间模型——先划清边界再写实现 |
@@ -168,23 +122,6 @@ flowchart TB
 | **质量门禁** | 契约校验 + 静态校验 + 真浏览器渲染验收，零错误才交付 |
 | **面向真实用户** | 每个项目都写清「解决什么痛点 / 面向谁」，配可运行示例与截图 |
 | **文档即产品** | 每个仓库都有结构完整、图文并茂的中文 README |
-
----
-
-## 🛠️ 技术栈
-
-<div align="center">
-
-| 方向 | 技术 |
-|:---|:---|
-| **语言与框架** | Java 17/8 · Spring Boot 3.3/2.1 · Python · Node.js 22 |
-| **架构** | DDD · 端口与适配器 · 插件化（SPI/ClassLoader）· ReAct 状态机 |
-| **数据与存储** | MySQL · H2 · MyBatis · Flyway · 追加式事件存储 |
-| **协议与集成** | OpenAI / Anthropic / Gemini 协议 · SSE · MCP · A2A · REST |
-| **前端与可视化** | 原生 HTML/CSS/JS（零构建）· Mermaid · CDP 真渲染 |
-| **工程化** | Maven 多模块 · Docker · Gitleaks 密钥扫描 · 架构测试 |
-
-</div>
 
 ---
 
